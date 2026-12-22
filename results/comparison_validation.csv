@@ -1,0 +1,5 @@
+experiment,family,optimizer,lr,momentum,weight_decay,trainable_parameters,epochs,best_f1_epoch,best_val_f1_macro,best_val_accuracy,last_val_accuracy,duration_min,hardware,source
+A1,CNN,SGD,0.01,0.9,0.0001,25786634,5,,0.0313,,0.1841,188.99,CPU,summary
+A2,CNN,Adam,0.001,,0.0001,25786634,5,4,0.1314,0.2969,0.2401,11.29,GPU CUDA,"summary; alternate earlier table: F1=.1084, accuracy=.2437, duration=10.88"
+B1,ResNet18,SGD,0.01,0.9,0.0001,5130,5,4,0.9517,0.958,,9.4,GPU CUDA (earlier summary),summary; earlier version duration=11.51
+B2,ResNet18,Adam,0.001,,0.0001,5130,5,3,0.9573,0.9621,0.9608,34.76,GPU CUDA (session report),saved log
