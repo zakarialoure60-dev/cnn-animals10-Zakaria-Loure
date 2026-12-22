@@ -1,5 +1,10 @@
 # Classification Animals-10 — CNN from scratch vs Transfer Learning
 
+## Vidéo de présentation
+
+[▶ Visionner la vidéo du TP Animals-10](https://drive.google.com/file/d/17lHijewN4xNlQocF_R5KsiidO-6U6YCt/view?usp=drive_link)
+
+
 **Zakaria LOURE** · Master 1 Intelligence Artificielle (Data Science) · 22 décembre 2026
 
 ## Objectif
